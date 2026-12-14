@@ -2,7 +2,7 @@ All-in-one student app: class timetable with attendance tracker and skip calcula
 
 Built with plain HTML, CSS and JavaScript. It runs in any browser, needs no installation or server, and keeps your data on your own device.
 
-Live demo: https://Bandi-Vijnatha.github.io/campus-hub/
+Live demo: https://Vijnatha.github.io/campus-hub/
 
 Features
 
@@ -60,7 +60,7 @@ Deploy on GitHub Pages
 1. Create a public repository and upload index.html and this README.md.
 2. Go to Settings > Pages.
 3. Under Branch, choose main and the / (root) folder, then save.
-4. After a minute or two your site is live at https://Bandi-Vijnatha.github.io/Campus-hub/.
+4. After a minute or two your site is live at https://Vijnatha.github.io/Campus-hub/.
 
 Your data and privacy
 
