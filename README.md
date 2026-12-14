@@ -60,7 +60,7 @@ Deploy on GitHub Pages
 1. Create a public repository and upload index.html and this README.md.
 2. Go to Settings > Pages.
 3. Under Branch, choose main and the / (root) folder, then save.
-4. After a minute or two your site is live at https://Vijnatha-Bandi.github.io/Campus-hub/.
+4. After a minute or two your site is live at https://Bandi Vijnatha.github.io/Campus-hub/.
 
 Your data and privacy
 
