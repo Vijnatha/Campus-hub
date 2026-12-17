@@ -2,7 +2,7 @@ All-in-one student app: class timetable with attendance tracker and skip calcula
 
 Built with plain HTML, CSS and JavaScript. It runs in any browser, needs no installation or server, and keeps your data on your own device.
 
-Live demo: https://Vijnatha.github.io/campus-hub/
+live demo:https://vijnatha.github.io/Campus-hub/
 
 Features
 
